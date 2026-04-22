@@ -1,0 +1,30 @@
+.coupon-banner {
+  background: linear-gradient(90deg, #efebef 0%, #dca4d1c0 100%);
+  overflow: hidden;
+  font-family:
+    -apple-system, BlinkMacOSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.get {
+  color: #dff2d7;
+  background-image: linear-gradient(225deg, #d49715 50%, #ef1010 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.right-part {
+   color: #C4A90C;
+  background-image: linear-gradient(45deg, #C4A90C 23%, #15CDD4 89%, #00F7D2 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.precentage{
+    
+  font-size: 100px;
+ 
+}

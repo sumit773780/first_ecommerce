@@ -1,0 +1,8 @@
+.logo {
+  color: #ffffff;
+  background-image: linear-gradient(225deg, #ffffff 47%, #0996ed 49%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
